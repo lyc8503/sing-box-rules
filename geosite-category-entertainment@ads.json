@@ -1,0 +1,24 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "analytics.tiktok.com",
+                "ads.youtube.com",
+                "ads-pixiv.net",
+                "disney.my.sentry.io",
+                "log-upload-os.hoyoverse.com",
+                "insights-collector.gog.com",
+                "adeventtracker.spotify.com",
+                "adstudio-assets.scdn.co",
+                "bloodhound.spotify.com"
+            ],
+            "domain_suffix": [
+                ".analytics.tiktok.com",
+                ".ads.youtube.com",
+                ".ads-pixiv.net",
+                ".log-upload-os.hoyoverse.com",
+                ".insights-collector.gog.com"
+            ]
+        }
+    ]
+}

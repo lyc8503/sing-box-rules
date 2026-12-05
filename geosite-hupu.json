@@ -1,0 +1,20 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "hupu.com",
+                "hupucdn.com",
+                "shihuo.cn",
+                "shihuocdn.cn",
+                "hoopchina.com.cn"
+            ],
+            "domain_suffix": [
+                ".hupu.com",
+                ".hupucdn.com",
+                ".shihuo.cn",
+                ".shihuocdn.cn",
+                ".hoopchina.com.cn"
+            ]
+        }
+    ]
+}
