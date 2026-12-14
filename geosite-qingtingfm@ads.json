@@ -1,0 +1,22 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "ad-cdn.qingting.fm",
+                "ad-cdn.qtfm.cn",
+                "ad.qingting.fm",
+                "ad.qtfm.cn",
+                "adlaunch.qingting.fm",
+                "adlaunch.qtfm.cn"
+            ],
+            "domain_suffix": [
+                ".ad-cdn.qingting.fm",
+                ".ad-cdn.qtfm.cn",
+                ".ad.qingting.fm",
+                ".ad.qtfm.cn",
+                ".adlaunch.qingting.fm",
+                ".adlaunch.qtfm.cn"
+            ]
+        }
+    ]
+}

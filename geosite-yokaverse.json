@@ -1,0 +1,28 @@
+{
+    "rules": [
+        {
+            "domain": [
+                "dobest.com",
+                "langrenclub.com",
+                "sanguosha.cn",
+                "sanguosha.com",
+                "xhlsgs.com",
+                "xinwuji.com",
+                "yokagames.com",
+                "yokaverse.com",
+                "zhuoyou.com"
+            ],
+            "domain_suffix": [
+                ".dobest.com",
+                ".langrenclub.com",
+                ".sanguosha.cn",
+                ".sanguosha.com",
+                ".xhlsgs.com",
+                ".xinwuji.com",
+                ".yokagames.com",
+                ".yokaverse.com",
+                ".zhuoyou.com"
+            ]
+        }
+    ]
+}
